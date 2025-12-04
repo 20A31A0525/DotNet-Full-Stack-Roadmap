@@ -1,0 +1,14 @@
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\bin\Debug\net8.0\CSharpFundamentalsSuite.exe
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\bin\Debug\net8.0\CSharpFundamentalsSuite.deps.json
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\bin\Debug\net8.0\CSharpFundamentalsSuite.runtimeconfig.json
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\bin\Debug\net8.0\CSharpFundamentalsSuite.dll
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\bin\Debug\net8.0\CSharpFundamentalsSuite.pdb
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\CSharpFundamentalsSuite.GeneratedMSBuildEditorConfig.editorconfig
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\CSharpFundamentalsSuite.AssemblyInfoInputs.cache
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\CSharpFundamentalsSuite.AssemblyInfo.cs
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\CSharpFundamentalsSuite.csproj.CoreCompileInputs.cache
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\CSharpFundamentalsSuite.dll
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\refint\CSharpFundamentalsSuite.dll
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\CSharpFundamentalsSuite.pdb
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\CSharpFundamentalsSuite.genruntimeconfig.cache
+C:\.NetFullStack\BackEnd\C#-Fundamentals\CSharpFundamentalsSuite\CSharpFundamentalsSuite\obj\Debug\net8.0\ref\CSharpFundamentalsSuite.dll
